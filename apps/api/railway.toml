@@ -1,0 +1,16 @@
+[build]
+builder = "NIXPACKS"
+
+[nixpacks]
+nodeVersion = "20"
+installCommand = "npm ci"
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "node dist/main.js"
+healthcheckPath = "/health"
+numReplicas = 1
+restartPolicyType = "always"
+port = 4000
+
+

@@ -1,0 +1,25 @@
+{
+  "name": "allo-frontdesk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front Desk System for Clinic Management",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix apps/api run start:dev\" \"npm --prefix apps/web run dev\"",
+    "dev:local": "./scripts/dev-local.sh",
+    "setup:local": "./scripts/setup-local.sh",
+    "build": "npm --prefix apps/api run build && npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/api run lint && npm --prefix apps/web run lint",
+    "test": "npm --prefix apps/api run test && npm --prefix apps/web run test",
+    "clean": "rm -rf node_modules apps/*/node_modules",
+    "typecheck": "npm --prefix apps/api run typecheck && npm --prefix apps/web run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
