@@ -1,0 +1,40 @@
+node_modules/
+.env
+.env.*
+dist/
+build/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.local
+*.sqlite
+*.sqlite3
+coverage/
+*.tgz
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+*.pid
+*.seed
+*.seed.*
+/apps/api/prisma/dev.db
+/apps/api/prisma/dev.db-journal
+docker-data/
+# Ignore OS generated files
+Thumbs.db
+# Ignore test output
+test-results/
+# Ignore next.js build output
+.next/
+out/
+# Ignore vercel output
+.vercel/
+# Ignore local database dumps
+*.sql
